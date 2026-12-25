@@ -1,2 +1,20 @@
-# canonical English forms: "variant seen": "canonical"
-# (empty for now — added as we notice inconsistencies)
+# Canonical forms and notes. Add as we go.
+characters:               # pronouns are mandatory — never "it" for these
+  Richard:   {pronoun: he, notes: "same person as Qingqiu; alias Draco when disguised"}
+  Qingqiu:   {pronoun: he, notes: "= Richard (player/hero name)"}
+  Ferguson:  {pronoun: he}
+  Knowles:   {pronoun: he, possessive: "Knowles’s"}
+  Mir:       {pronoun: he}
+  Jones:     {pronoun: he, possessive: "Jones’s"}
+  Third Princess: {pronoun: she, notes: "always capitalised"}
+  Scarlet Council elder / Vice President: {pronoun: he, notes: "write 'Vice President' (no hyphen)"}
+terms:
+  "Templar City": "Templar City (no 'the' needed; note: 'Twilight City' in ch.166 is probably the same place — unconfirmed)"
+  "Covenant of Evil": "never 'evil pact' / 'Covent of Evil'"
+  "Oath of Light": "keep"
+  "S-Rank": "always S-Rank / A-rank style: capitalise the letter, lowercase 'rank' in running text e.g. 'S-rank mission'"
+unclear_mistranslations:  # left as in source until user clarifies
+  - "Tibetan soldier card"
+  - "GG's script"
+  - "hit sugar palm"
+  - "sublimely / starkly"
