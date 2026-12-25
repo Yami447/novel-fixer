@@ -9,7 +9,8 @@ characters:               # pronouns are mandatory — never "it" for these
   Third Princess: {pronoun: she, notes: "always capitalised"}
   Scarlet Council elder / Vice President: {pronoun: he, notes: "write 'Vice President' (no hyphen)"}
 terms:
-  "Templar City": "Templar City (no 'the' needed; note: 'Twilight City' in ch.166 is probably the same place — unconfirmed)"
+  "Templar City": "Templar City — the Oath of Light's city; always 'Templar City'"
+  "Twilight City": "A SEPARATE city, ruled by Richard (his own territory). Never confuse or merge with Templar City."
   "Covenant of Evil": "never 'evil pact' / 'Covent of Evil'"
   "Oath of Light": "keep"
   "S-Rank": "always S-Rank / A-rank style: capitalise the letter, lowercase 'rank' in running text e.g. 'S-rank mission'"
