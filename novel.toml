@@ -1,0 +1,4 @@
+title = "Lord Of The World: I Become The Lord Of The Desert From The Start"
+base_url = "https://novelphoenix.com/novel/lord-of-the-world-i-become-the-lord-of-the-desert-from-the-start"
+chapter_url = "{base_url}/chapter-{n}"
+delay_seconds = 1.5
