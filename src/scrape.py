@@ -1,5 +1,5 @@
 """Usage: .venv/bin/python src/scrape.py 161 180   (inclusive range)"""
-import json, sys, time, tomllib, pathlib, requests, truststore
+import json, re, sys, time, tomllib, pathlib, requests, truststore
 from bs4 import BeautifulSoup
 
 truststore.inject_into_ssl()
@@ -14,8 +14,18 @@ def scrape(n):
     if r.status_code != 200:
         raise RuntimeError(f"{url} -> HTTP {r.status_code}")
     soup = BeautifulSoup(r.text, "lxml")
-    title = soup.select_one(".chapter-title").get_text(strip=True)
     box = soup.select_one("#content")
+    # the visible .chapter-title is truncated by the site; the first <h4> in the body has the full title
+    h4 = box.find("h4")
+    full = h4.get_text(" ", strip=True) if h4 else ""
+    full = re.split(r"\s*Translator:", full)[0]
+    while True:  # strip repeated "Chapter 173:" / "Chapter 155:" / "61:" prefixes
+        new = re.sub(r"^\W*(Chapter\s+)?\d+\s*[:\-–]\s*", "", full, flags=re.I)
+        if new == full: break
+        full = new
+    if not full:
+        full = soup.select_one(".chapter-title").get_text(strip=True).split(" - ", 1)[-1]
+    title = f"Chapter {n} - {full.strip()}"
     paras = [p.get_text().strip() for p in box.find_all("p")]
     paras = [p for p in paras if p]
     return {"n": n, "url": url, "title": title, "paragraphs": paras}

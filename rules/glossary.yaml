@@ -6,6 +6,12 @@ characters:               # pronouns are mandatory — never "it" for these
   Knowles:   {pronoun: he, possessive: "Knowles’s"}
   Mir:       {pronoun: he}
   Jones:     {pronoun: he, possessive: "Jones’s"}
+  Gray:      {pronoun: he, notes: "Richard's mummy subordinate"}
+  Gunter:    {pronoun: he, notes: "subordinate left at the lake (assumed)"}
+  Karu:      {pronoun: he}
+  Xina:      {pronoun: she, notes: "spelling: Xina (source sometimes 'Xena')"}
+  Adele:     {pronoun: she, notes: "gender never stated in source; 'she' assumed in ch.190 — avoid pronouns where possible"}
+  Wind Song: {pronoun: he, notes: "possibly a player name; maybe same person as Feng Ge — unconfirmed"}
   Third Princess: {pronoun: she, notes: "always capitalised"}
   Scarlet Council elder / Vice President: {pronoun: he, notes: "write 'Vice President' (no hyphen)"}
 terms:
