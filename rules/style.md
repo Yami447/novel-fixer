@@ -12,7 +12,8 @@ The goal is NOT just grammar. The source is machine-style translation, so the re
 1. **Pronouns for characters.** Named characters and people (including non-human sapient ones such as elders, commanders, Ferguson, Knowles, Mir, Jones) are **he/she/his/her/him — never "it/its"**. Use "it" only for objects, animals, or truly non-sentient things. Pick gender from context, and keep it consistent. For an unidentified figure, repeat "the figure" instead of "it".
 2. **Literal word-for-word renderings.** Replace stiff adverb/adjective constructions with natural ones.
    - "his expression was exceedingly ugly" → "his expression was very ugly"
-   - "exceedingly" is almost always wrong. Prefer very / extremely / incredibly, whichever fits.
+   - "The scene was enormously exaggerated" → "The scene was very exaggerated"
+   - Intensifier adverbs like exceedingly / enormously / sublimely / starkly / cardinally / utmost are almost always machine-translation artifacts. Use plain very / extremely / incredibly / completely, whichever fits. Keep "enormously" only where it is natural ("enormously difficult", "reduced enormously").
 3. **Illogical subject/verb pairings.** Check that the grammatical subject can actually do the verb.
    - "Following a superior like me won't mistreat you" → "You won't be mistreated if you follow a superior like me."
 4. **Wrong collocations.** Use the idiomatic noun.

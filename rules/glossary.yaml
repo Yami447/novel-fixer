@@ -12,6 +12,13 @@ characters:               # pronouns are mandatory — never "it" for these
   Xina:      {pronoun: she, notes: "spelling: Xina (source sometimes 'Xena')"}
   Adele:     {pronoun: she, notes: "gender never stated in source; 'she' assumed in ch.190 — avoid pronouns where possible"}
   Wind Song: {pronoun: he, notes: "possibly a player name; maybe same person as Feng Ge — unconfirmed"}
+  Jonah Thorin: {pronoun: he, notes: "Adele's father"}
+  Lucy:      {pronoun: she, notes: "~14, tailor hero, D-rank"}
+  Aunt Susan: {pronoun: she}
+  Onyx:      {pronoun: he}
+  Baal:      {pronoun: he, notes: "assumed"}
+  Green Tooth: {pronoun: he, notes: "gnome; assumed"}
+  God's Ancient Tree: {pronoun: it, notes: "a boss monster, not a character; nicknamed 'Treebeard' in ch.199"}
   Third Princess: {pronoun: she, notes: "always capitalised"}
   Scarlet Council elder / Vice President: {pronoun: he, notes: "write 'Vice President' (no hyphen)"}
 terms:
@@ -19,6 +26,9 @@ terms:
   "Twilight City": "A SEPARATE city, ruled by Richard (his own territory). Never confuse or merge with Templar City."
   "Covenant of Evil": "never 'evil pact' / 'Covent of Evil'"
   "Oath of Light": "keep"
+  "Ankham": "the evil god; never 'Ankam'"
+  "Dark Temple": "never 'Dak Temple'"
+  "Thorin Blacksmith": "Adele Thorin's family forge (never 'Solin')"
   "S-Rank": "always S-Rank / A-rank style: capitalise the letter, lowercase 'rank' in running text e.g. 'S-rank mission'"
 unclear_mistranslations:  # left as in source until user clarifies
   - "Tibetan soldier card"
