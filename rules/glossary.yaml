@@ -6,8 +6,8 @@ characters:               # pronouns are mandatory — never "it" for these
   Knowles:   {pronoun: he, possessive: "Knowles’s"}
   Mir:       {pronoun: he}
   Jones:     {pronoun: he, possessive: "Jones’s"}
-  Gray:      {pronoun: he, notes: "Richard's mummy subordinate; recruited the SKELETON DEMON (never the dragon)"}
-  Gunter:    {pronoun: he, notes: "Blood Lich; recruited the SKELETON BLOOD DRAGON (never the demon)"}
+  Gray:      {pronoun: he, notes: "A MUMMY MAGE (Richard's subordinate). Recruits from demon corpses → the SKELETON DEMON (never the dragon). Controls the curse language."}
+  Gunter:    {pronoun: he, notes: "A mummy and a Blood Lich (Richard's subordinate). 'Blood Lich Gunter' in ch.188 is CORRECT — keep it. Recruits from dragon corpses → the SKELETON BLOOD DRAGON (never the demon)."}
   Karu:      {pronoun: he}
   Xina:      {pronoun: she, notes: "spelling: Xina (source sometimes 'Xena')"}
   Adele:     {pronoun: she, notes: "gender never stated in source; 'she' assumed in ch.190 — avoid pronouns where possible"}

@@ -35,5 +35,5 @@ Careful: "Giant / colossal-axe Death Knight" (Rare) is NOT the Axe of the Dead (
 5. Only the troop that was upgraded changes; never relabel other Rare troops.
 
 ## Other fixed facts
-- Gunter = skeleton blood dragon (recruited from the dragon corpse). Gray = skeleton demon (recruited from the demon corpse). Swapped in the source in places — always use this assignment.
+- Gunter is a mummy who recruits from dragon corpses → skeleton blood dragon. Gray is a mummy mage who recruits from demon corpses → skeleton demon. Swapped in the source in places — always use this assignment.
 - "Jujube" is a mistranslation. The crop is **Russian olive** (field/forest).
