@@ -24,6 +24,10 @@ characters:               # pronouns are mandatory — never "it" for these
   Sel Bloodhoof: {pronoun: he, notes: "level 15, B-rank lord of Bloodhoof City"}
   Brown (Lord Brown): {pronoun: he, notes: "gray-colored dwarf lord, level 12 alchemist hero (ch.249-250)"}
   Alves:     {pronoun: he, notes: "the skeleton blood dragon promoted to A-rank hero (ch.244); source says 'it' — he assumed, report"}
+  Korro:     {pronoun: he, notes: "commander (ch.243-244)"}
+  Boer:      {pronoun: he, notes: "barbarian (ch.236-237); assumed"}
+  Alves:     {pronoun: he, notes: "(duplicate entry kept in sync) skeleton blood dragon → A-rank giant dragon hero"}
+  "Hina": "typo for Xina — always Xina"
   Third Princess: {pronoun: she, notes: "always capitalised"}
   Scarlet Council elder / Vice President: {pronoun: he, notes: "write 'Vice President' (no hyphen)"}
 terms:
