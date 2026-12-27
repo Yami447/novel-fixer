@@ -19,9 +19,15 @@ characters:               # pronouns are mandatory — never "it" for these
   Baal:      {pronoun: he, notes: "assumed"}
   Green Tooth: {pronoun: he, notes: "gnome; assumed"}
   God's Ancient Tree: {pronoun: it, notes: "a boss monster, not a character; nicknamed 'Treebeard' in ch.199"}
+  Renee:     {pronoun: she, notes: "contract soul, level 10, divine life (ch.234); assumed"}
+  Gray Horn: {pronoun: he, notes: "dungeon barbarian hero (ch.235-236). NOT Gray the mummy mage."}
+  Sel Bloodhoof: {pronoun: he, notes: "level 15, B-rank lord of Bloodhoof City"}
+  Brown (Lord Brown): {pronoun: he, notes: "gray-colored dwarf lord, level 12 alchemist hero (ch.249-250)"}
+  Alves:     {pronoun: he, notes: "the skeleton blood dragon promoted to A-rank hero (ch.244); source says 'it' — he assumed, report"}
   Third Princess: {pronoun: she, notes: "always capitalised"}
   Scarlet Council elder / Vice President: {pronoun: he, notes: "write 'Vice President' (no hyphen)"}
 terms:
+  "wyvern": "'twin-legged / two-legged flying dragon' is a mistranslation → always write 'wyvern(s)'. ('bipedal wyverns' is fine.)"
   "Templar City": "Templar City — the Oath of Light's city; always 'Templar City'"
   "Twilight City": "A SEPARATE city, ruled by Richard (his own territory). Never confuse or merge with Templar City."
   "Covenant of Evil": "never 'evil pact' / 'Covent of Evil'"

@@ -21,11 +21,17 @@ Careful: "Giant / colossal-axe Death Knight" (Rare) is NOT the Axe of the Dead (
 | Axe of the Dead — the NEW ten lairs (bought ch.187–189, ~100 troops) | **Elite** | Separate batch. Must upgrade Elite → Rare → Advanced. "Elite"/"rare" labels in ch.194 are correct for this batch. When it reaches Rare, its "rare" labels are correct; when it reaches Advanced, switch to Advanced. |
 | Bandaged Mummy, Poison Scorpion Warrior, Giant (colossal) Axe Death Knight, Sand Condensation Archer, Crazy Sand (yellow sand) Mage | Rare | Real Rare as of ch.191 (reader confirmed). Track upgrades after 191. |
 | Heavy Sword Warrior | Glorious | |
-| Skeleton Demon (5) | Glorious 1-star (ch.195 notice) | Ch.203 list files it under Crown — conflict in source; unresolved. |
-| Skeleton Blood Dragon (1) | Crown 1-star | ch.203 |
+| Skeleton Demon (5) | **Crown** | Reader decided (after ch.220): both the Skeleton Demon and the Skeleton Blood Dragon are Crown from now on. Ch.195 notice still says 'Glorious 1-star' (left as is; may have been upgraded between 195 and 203). From 221 on use Crown. |
+| Skeleton Blood Dragon (1) | **Crown** 1-star | ch.203; reader confirmed |
 
 ## Upgrade-event log (append as found; "from chapter N" = real tier in force from N on)
-- (none after ch.191 yet — the pre-scan of 221+ will add entries)
+- Pre-scan of ch.221–250 (done): NO tier upgrades happen in 221–250. Only quantity changes, recruits and mislabels:
+  - ch.224 weekly refresh: the source line "Rare troops — dark gargoyle 120→140, undead soldier 40→45" is the translation bug → write **Advanced** (the old Dark Gargoyle / Axe of the Dead lairs). The line "Elite troops — mummy guardian 150→250, axe of the dead 100→150" is the NEW Axe of the Dead batch and is correctly Elite. Real Rare in the same list: bandage mummy, scorpion warrior, giant axe death knight, sand condensation archer, mad (crazy) sand mage, cursed pharaoh.
+  - ch.226: Gunter and Gray recruit 24 teams of blood-colored mummies, "Rare 1-star" potential — keep as the source says (Rare).
+  - ch.234: Gunter recruits 30 more Skeleton Blood Dragons from wyvern corpses (Crown 1-star, level 10). Two Skeleton Demons die in battle.
+  - ch.239: hypothetical lines only ("enough to upgrade 60 elite-level troops to rare-level", "six rare-level troops to brilliant-level") — nothing is upgraded. Write "brilliant" as Glorious.
+  - ch.241–244: the first Skeleton Blood Dragon is promoted to an A-rank HERO named Alves (a hero promotion, not a lair tier change).
+  - Enemy troops (wyverns, evil eyes, half-snake-people, Bloodhoof City troops) carry their own labels (Rare / glorious-level); leave them as the source says, only fixing wording. Ch.229's odd "advanced glorious-level wyverns" → render as "Advanced and Glorious-level wyverns" and report it.
 
 ## Procedure for every new batch
 1. **Pre-scan** (before the editing agents start): read the batch's raw chapters in order and list every event where a troop type is upgraded (esp. Rare → Advanced), recruited, or newly bought, with the chapter number.
