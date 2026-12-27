@@ -21,3 +21,8 @@ The goal is NOT just grammar. The source is machine-style translation, so the re
 5. **Awkward abstract-noun subjects** → make the person the subject.
    - "The utmost sincere gratitude filled its tone." → "His tone was filled with the utmost gratitude."
 6. **Odd single-word mistranslations** (e.g. "sublime" for an expression, "Tibetan soldier card", "GG's script"): choose the word that fits the context, and note it in the final report so the user can check it.
+
+## Required companion files
+- rules/glossary.yaml — characters, pronouns, place names.
+- rules/troops.md — troop rarity tiers, the Rare→Advanced translation bug, the per-chapter ledger, and the pre-scan procedure. Apply it in every batch.
+- "Jujube" → "Russian olive" (mistranslation).
