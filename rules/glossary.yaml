@@ -28,6 +28,18 @@ characters:               # pronouns are mandatory — never "it" for these
   Boer:      {pronoun: he, notes: "barbarian (ch.236-237); assumed"}
   Alves:     {pronoun: he, notes: "(duplicate entry kept in sync) skeleton blood dragon → A-rank giant dragon hero"}
   "Hina": "typo for Xina — always Xina"
+  Emily:     {pronoun: she, notes: "centaur boss / ancient guardian, level 15, now child-minded; Richard's 'daughter'"}
+  Vale:      {pronoun: she, notes: "~17-18, internal affairs hero, B-rank, level 6"}
+  Kevin:     {pronoun: he, notes: "middle-aged refugee leader"}
+  Nassie:    {pronoun: he, notes: "winemaker, B-rank hero"}
+  Reis:      {pronoun: he, notes: "chef, B-rank hero"}
+  Nali:      {pronoun: he, notes: "boy ~12-13 (ch.256)"}
+  Kurto:     {pronoun: he, notes: "kobold evil god"}
+  Auntie Marie: {pronoun: she, notes: "agricultural area (ch.291)"}
+  Chris:     {pronoun: he, notes: "player, secret society president; gender assumed"}
+  Xina Krina: {pronoun: she, notes: "Xina; promoted to Beyond A-rank in ch.286"}
+  Karu:      {pronoun: he, notes: "old gray-haired mummy hero; 'Carl' once = Karu"}
+  Brown:     {pronoun: he, notes: "source often says 'it' — always he"}
   Third Princess: {pronoun: she, notes: "always capitalised"}
   Scarlet Council elder / Vice President: {pronoun: he, notes: "write 'Vice President' (no hyphen)"}
 terms:

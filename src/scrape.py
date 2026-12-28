@@ -19,15 +19,27 @@ def scrape(n):
     h4 = box.find("h4")
     full = h4.get_text(" ", strip=True) if h4 else ""
     full = re.split(r"\s*Translator:", full)[0]
-    while True:  # strip repeated "Chapter 173:" / "Chapter 155:" / "61:" prefixes
-        new = re.sub(r"^\W*(Chapter\s+)?\d+\s*[:\-–]\s*", "", full, flags=re.I)
+    if not full:  # some chapters have no <h4>; fall back to the (possibly truncated) visible title
+        full = soup.select_one(".chapter-title").get_text(strip=True).split(" - ", 1)[-1]
+    # strip duplicated numbering prefixes: "Chapter 173:", "294 Chapter 253:", "49:" — but never "3-Stars"
+    pats = [r"^\s*(?:Chapter\s+)?\d+\s*:\s*", r"^\s*\d+\s+(?=Chapter\b)", r"^\s*Chapter\s+\d+\s+[-–]\s+"]
+    while True:
+        new = full
+        for pat in pats:
+            new = re.sub(pat, "", new, flags=re.I)
         if new == full: break
         full = new
-    if not full:
-        full = soup.select_one(".chapter-title").get_text(strip=True).split(" - ", 1)[-1]
     title = f"Chapter {n} - {full.strip()}"
     paras = [p.get_text().strip() for p in box.find_all("p")]
-    paras = [p for p in paras if p]
+    # the site injects a watermark ("innread.com", often in styled unicode letters, sometimes glued to a real paragraph)
+    wm = re.compile(r"\s*(?:&nbsp;)?\s*[iі𝒊𝓲𝐢𝘪]\S{0,3}n+\S{0,3}r\S{0,3}e\S{0,3}a\S{0,3}d\S*\s*(?:&nbsp;)?\s*\S{0,3}c\S{0,3}o\S{0,3}m\b|[\U0001D400-\U0001D7FF]{2,}[^\n]*", re.I)
+    cleaned = []
+    for p in paras:
+        lines = [l for l in p.split("\n")]
+        keep = [l for l in lines if not (wm.fullmatch(l.strip()) or re.search(r"[\U0001D400-\U0001D7FF]", l) and len(l.strip()) < 40)]
+        p = "\n".join(keep).strip()
+        if p: cleaned.append(p)
+    paras = cleaned
     return {"n": n, "url": url, "title": title, "paragraphs": paras}
 
 if __name__ == "__main__":

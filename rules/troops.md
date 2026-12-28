@@ -17,7 +17,7 @@ Careful: "Giant / colossal-axe Death Knight" (Rare) is NOT the Axe of the Dead (
 | Troop | Real tier | Notes |
 |---|---|---|
 | Axe of the Dead / undead soldiers (original lairs, 40 troops) | **Advanced** | Already Advanced BEFORE ch.161 (reader confirmed) → every "Rare" label on them from ch.161 on is wrong. Already fixed in 161–220. |
-| Dark Gargoyle (original lairs, 120 troops) | **Advanced** | Same as above. |
+| Dark Gargoyle (original lairs, 120 troops) | **Advanced** (→ **Glorious** from ch.296) | Same as above. |
 | Axe of the Dead — the NEW ten lairs (bought ch.187–189, ~100 troops) | **Elite** | Separate batch. Must upgrade Elite → Rare → Advanced. "Elite"/"rare" labels in ch.194 are correct for this batch. When it reaches Rare, its "rare" labels are correct; when it reaches Advanced, switch to Advanced. |
 | Bandaged Mummy, Poison Scorpion Warrior, Giant (colossal) Axe Death Knight, Sand Condensation Archer, Crazy Sand (yellow sand) Mage | Rare | Real Rare as of ch.191 (reader confirmed). Track upgrades after 191. |
 | Heavy Sword Warrior | Glorious | |
@@ -25,6 +25,7 @@ Careful: "Giant / colossal-axe Death Knight" (Rare) is NOT the Axe of the Dead (
 | Skeleton Blood Dragon (1) | **Crown** 1-star | ch.203; reader confirmed |
 
 ## Upgrade-event log (append as found; "from chapter N" = real tier in force from N on)
+- Pre-scan of ch.251–300 (done): the ONLY tier events are in ch.296 (see 'Ledger update from ch.296' above). Ch.251–295 and 298–300: no upgrades. Other notes: ch.277 "The system upgraded the rest of the troop lairs to rare-level" is ambiguous (leave as written); ch.290 "A rare troop lair would require 5 million units to upgrade to glorious level" is really an ADVANCED lair; ch.261 "upgraded all troops to one level" is a +1 level, not a tier; ch.259 says 4/5 of the skeleton blood dragons died yet the number did not decrease (source contradiction, keep). Venomous wasps, enemy ogre/bat cavalry, half-murlocs etc. keep their own labels.
 - Pre-scan of ch.221–250 (done): NO tier upgrades happen in 221–250. Only quantity changes, recruits and mislabels:
   - ch.224 weekly refresh: the source line "Rare troops — dark gargoyle 120→140, undead soldier 40→45" is the translation bug → write **Advanced** (the old Dark Gargoyle / Axe of the Dead lairs). The line "Elite troops — mummy guardian 150→250, axe of the dead 100→150" is the NEW Axe of the Dead batch and is correctly Elite. Real Rare in the same list: bandage mummy, scorpion warrior, giant axe death knight, sand condensation archer, mad (crazy) sand mage, cursed pharaoh.
   - ch.226: Gunter and Gray recruit 24 teams of blood-colored mummies, "Rare 1-star" potential — keep as the source says (Rare).
@@ -32,6 +33,15 @@ Careful: "Giant / colossal-axe Death Knight" (Rare) is NOT the Axe of the Dead (
   - ch.239: hypothetical lines only ("enough to upgrade 60 elite-level troops to rare-level", "six rare-level troops to brilliant-level") — nothing is upgraded. Write "brilliant" as Glorious.
   - ch.241–244: the first Skeleton Blood Dragon is promoted to an A-rank HERO named Alves (a hero promotion, not a lair tier change).
   - Enemy troops (wyverns, evil eyes, half-snake-people, Bloodhoof City troops) carry their own labels (Rare / glorious-level); leave them as the source says, only fixing wording. Ch.229's odd "advanced glorious-level wyverns" → render as "Advanced and Glorious-level wyverns" and report it.
+
+## Ledger update from ch.296 (verified against the raw text)
+In ch.296 Richard upgrades lairs (the translation mislabels most of it):
+- 13 Elite lairs → **Rare** (3 Guardian Mummy lairs + the 10 NEW Axe of the Dead "Battle-Axe Log Cabin" lairs). 7-day cooldown, so they are Rare from ch.296 on. (Ch.297: "would take two weeks to upgrade to glorious" = Rare→Advanced→Glorious, 7 days each.)
+- 18 Rare lairs → **Advanced** (cost 500,000 each, 9M total; source says "rare-level"): Bandaged Mummy (Great Pyramid, 3), Scorpion Warrior (1), Cursed Pharaoh (1), Sand Condensation Archer (5), Giant Axe Death Knight (3), Sand/Crazy Sand Mage (5). With the 3 already-Advanced lairs = "21 rare-level lairs" in the source = 21 Advanced.
+- The 3 Advanced lairs (2 Dark Gargoyle + 1 original Axe of the Dead "Tomahawk Wooden House") → **Glorious 3-stars** (5M each). The panel text still says "(Rare 3-stars)" after this — stale label, write Glorious.
+- Glorious→Crown needs 10 Glorious lairs + 50M (stated only, not done).
+So FROM CH.296: Advanced = Bandaged Mummy, Scorpion Warrior, Cursed Pharaoh, Sand Condensation Archer, Giant Axe Death Knight, Sand Mage. Glorious = Dark Gargoyle, original Axe of the Dead, Heavy Sword Warrior. Rare = Guardian Mummy, NEW Axe of the Dead ("undead soldiers" of the Battle-Axe Log Cabin). Crown = Skeleton Blood Dragon, Skeleton Demon. BEFORE ch.296 (ch.251–295) the older ledger rows apply (those six were Rare, gargoyle/old Axe Advanced, new Axe Elite).
+Source mislabels from 296 on: lists headed "Rare-Level Troop-Type Lairs: Bandaged Mummy… Cursed Pharaoh…" (ch.297) are really Advanced; "rare-level" in "the main force was rare-level soldiers" (ch.297) is really Advanced (mixed).
 
 ## Procedure for every new batch
 1. **Pre-scan** (before the editing agents start): read the batch's raw chapters in order and list every event where a troop type is upgraded (esp. Rare → Advanced), recruited, or newly bought, with the chapter number.
