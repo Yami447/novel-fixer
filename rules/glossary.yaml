@@ -40,6 +40,17 @@ characters:               # pronouns are mandatory — never "it" for these
   Xina Krina: {pronoun: she, notes: "Xina; promoted to Beyond A-rank in ch.286"}
   Karu:      {pronoun: he, notes: "old gray-haired mummy hero; 'Carl' once = Karu"}
   Brown:     {pronoun: he, notes: "source often says 'it' — always he"}
+  Sam:       {pronoun: he, notes: "one-armed blacksmith hero (ch.312+)"}
+  Shanna:    {pronoun: she, notes: "blind; Sam's sweetheart"}
+  Steamed Bun Lover: {pronoun: he, notes: "player (ch.332); 'Steamed Bum Lover' is a typo"}
+  Cheng Feng: {pronoun: he}
+  Yuan Shun: {pronoun: he, notes: "recruits blood mummies as cannon fodder (ch.321)"}
+  Lord Reed: {pronoun: he, notes: "kobold lord (ch.302)"}
+  Vanessa/Windsor: {pronoun: she, notes: "president of the Phoenix-Tail Flower Chamber of Commerce; 'Sister Vanessa' and 'Sister Windsor' look like the same woman — report"}
+  Black Robe Merchant: {pronoun: he, notes: "space merchant, Level 20 'Transcendence' (ch.340-343)"}
+  Creath:    {pronoun: he, notes: "named in ch.331 as Alves's Blood Dragon — report if unclear"}
+  Rotten Worm: {pronoun: it, notes: "level 15 boss, ch.350"}
+  "Gaunt": "typo for Gunter"
   Third Princess: {pronoun: she, notes: "always capitalised"}
   Scarlet Council elder / Vice President: {pronoun: he, notes: "write 'Vice President' (no hyphen)"}
 terms:
