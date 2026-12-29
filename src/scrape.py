@@ -38,6 +38,7 @@ def scrape(n):
         lines = [l for l in p.split("\n")]
         keep = [l for l in lines if not (wm.fullmatch(l.strip()) or re.search(r"[\U0001D400-\U0001D7FF]", l) and len(l.strip()) < 40)]
         p = "\n".join(keep).strip()
+        p = re.sub(r"\s*[\U0001D400-\U0001D7FF][^\n]{0,40}$", "", p).strip()  # watermark glued to the end of a paragraph
         if p: cleaned.append(p)
     paras = cleaned
     return {"n": n, "url": url, "title": title, "paragraphs": paras}
