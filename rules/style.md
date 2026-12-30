@@ -27,6 +27,11 @@ The goal is NOT just grammar. The source is machine-style translation, so the re
 - rules/troops.md — troop rarity tiers, the Rare→Advanced translation bug, the per-chapter ledger, and the pre-scan procedure. Apply it in every batch.
 - "Jujube" → "Russian olive" (mistranslation).
 
-## Unit terminology (PENDING user decision — see ch.14)
-Source ch.14 states: "One squad had 10 people, one squadron had 10 squads, and one legion had 10 squadrons." Ch.16: "more than a squadron, which was more than a hundred people"; ch.194: 100 gargoyles = a squadron; ch.38: 68 troops = "close to seven squads". Ch.1–50 also use "team"/"small team" for the same 10-person unit as "squad".
-So: team = squad = 10; squadron = 100; legion = 1,000. The earlier blanket "squadron/company -> squad" rewrite (ch.161–350) was too aggressive and is under review.
+## Unit terminology (USER-DECIDED, final)
+Source ch.14: "One squad had 10 people, one squadron had 10 squads, and one legion had 10 squadrons." The translation also calls the 10-person unit a "team" and sometimes a "company". Use ONLY these three words for troop units:
+- **squad** = 10 troops. Source "team" / "small team" / "squad" (when it means troops, ~10) -> **squad**. "a small team of X" -> "a squad of X".
+- **squadron** = 10 squads = 100 troops. Source "squadron" -> **squadron**. Ch.16 "more than a squadron, more than a hundred people"; ch.194 "100 dark gargoyles… a squadron".
+- **legion** = 10 squadrons = 1,000 troops.
+- Source "company/companies": decide from the numbers in context (about 10 -> squad; about 100 -> squadron; unclear -> report it). Never write "company" for troops.
+- Check the arithmetic: "three squads" = 30 troops, "five squadrons" = 500, etc.; if the text gives a head-count, the unit must match it.
+- NOT troop units (keep "team"): non-military groups such as "search team", "exploration team", "rescue team", "carriage team", a player/guild "team". Real businesses (the "Shining Era" company) stay "company". "companions" is a different word.
