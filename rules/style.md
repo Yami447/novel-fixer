@@ -26,3 +26,6 @@ The goal is NOT just grammar. The source is machine-style translation, so the re
 - rules/glossary.yaml — characters, pronouns, place names.
 - rules/troops.md — troop rarity tiers, the Rare→Advanced translation bug, the per-chapter ledger, and the pre-scan procedure. Apply it in every batch.
 - "Jujube" → "Russian olive" (mistranslation).
+
+## Unit terminology
+- The source mixes "company", "companies", "squadron(s)" and "squad(s)" for the SAME troop unit (a group of troops, e.g. "three companies of void hunters"). Always write **squad / squads**. Never "company" (for troops) or "squadron". (Real businesses like the "Shining Era" company are unaffected.)
