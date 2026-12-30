@@ -29,3 +29,7 @@ The goal is NOT just grammar. The source is machine-style translation, so the re
 
 ## Unit terminology
 - The source mixes "company", "companies", "squadron(s)" and "squad(s)" for the SAME troop unit (a group of troops, e.g. "three companies of void hunters"). Always write **squad / squads**. Never "company" (for troops) or "squadron". (Real businesses like the "Shining Era" company are unaffected.)
+
+### Troop unit hierarchy (user-confirmed; text evidence in ch.162, 194, 298)
+1 team = 10 troops; 1 squad (squadron/company) = 10 teams = 100 troops; 1 legion = 10 squads = 1,000 troops.
+Use team / squad / legion only. Evidence: ch.162 "a team of ten people"; ch.194 "100 dark gargoyles… just enough for a squad"; ch.298 "five legions". Ch.163 "squad of longsword warriors" and 178 "more than a squad of sandworms" are the translator's own wording — left as is.
