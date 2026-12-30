@@ -34,4 +34,5 @@ Source ch.14: "One squad had 10 people, one squadron had 10 squads, and one legi
 - **legion** = 10 squadrons = 1,000 troops.
 - Source "company/companies": decide from the numbers in context (about 10 -> squad; about 100 -> squadron; unclear -> report it). Never write "company" for troops.
 - Check the arithmetic: "three squads" = 30 troops, "five squadrons" = 500, etc.; if the text gives a head-count, the unit must match it.
+- "Brigade" in the source (ch.297-298, where "21 brigades = 210 squadrons" is stated loosely) = **squadron** (100 troops); write squadron.
 - NOT troop units (keep "team"): non-military groups such as "search team", "exploration team", "rescue team", "carriage team", a player/guild "team". Real businesses (the "Shining Era" company) stay "company". "companions" is a different word.
