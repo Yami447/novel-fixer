@@ -39,3 +39,4 @@ Source ch.14: "One squad had 10 people, one squadron had 10 squads, and one legi
 
 ### Ch.298 exception (verified against raw)
 Ch.298 states the author's own chain: "21 brigades, 210 squadrons, 2100 squads" (=21,000 troops; text also says 20,000 vs 2,000, "tens of thousands", 10,000 reinforcements). So in ch.298 brigade = battalion = **legion** (1,000), 210 squadrons, 2,100 squads. The source's "two legions" (twice) contradicts this and is written as "more than twenty legions". In ch.255/257 "brigades" sit alongside "companies" of ~100, so those stay squadron. Rule: brigade/battalion = legion if the text gives a total of thousands, squadron if it sits beside companies/squadrons of ~100.
+Ch.298 follow-ups: kobold army = 6 legions (~6,000) of the 21+ legions (~21,000) Chris brought; ch.299 "an entire legion of kobolds" is fine; ch.301 "10,000 soldiers" = "more than ten legions" (source says four — author slip); ch.303 "two legions" = "more than twenty legions".
