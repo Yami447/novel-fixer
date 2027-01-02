@@ -48,12 +48,12 @@ def main():
     chapters = [(int(f.stem), *parse(f)) for f in files]
     for i, (n, title, paras) in enumerate(chapters):
         body = "".join("<hr>" if re.fullmatch(r"[*\s]+", p) else f"<p>{html.escape(p)}</p>" for p in paras)
-        prev = f'<a rel="prev" href="{chapters[i-1][0]}.html">← Prev</a>' if i else "<span>← Prev</span>"
-        nxt = f'<a rel="next" href="{chapters[i+1][0]}.html">Next →</a>' if i < len(chapters)-1 else "<span>Next →</span>"
+        prev = f'<a rel="prev" href="{chapters[i-1][0]}">← Prev</a>' if i else "<span>← Prev</span>"
+        nxt = f'<a rel="next" href="{chapters[i+1][0]}">Next →</a>' if i < len(chapters)-1 else "<span>Next →</span>"
         nav = f'<nav>{prev}<a href="./">Index</a>{nxt}</nav>'
         (OUT / f"{n}.html").write_text(page(f"{title} – {cfg['title']}", f'<div class="sub"><a href="./">{NOVEL}</a></div><h1>{html.escape(title)}</h1>{nav}{body}{nav}'))
-    items = "".join(f'<li><a href="{n}.html">{html.escape(t)}</a></li>' for n, t, _ in reversed(chapters))
-    first = f'<p><a href="{chapters[0][0]}.html">Start reading →</a></p>' if chapters else ""
+    items = "".join(f'<li><a href="{n}">{html.escape(t)}</a></li>' for n, t, _ in reversed(chapters))
+    first = f'<p><a href="{chapters[0][0]}">Start reading →</a></p>' if chapters else ""
     (OUT / "index.html").write_text(page(cfg["title"], f"<h1>{NOVEL}</h1>{first}<ul>{items}</ul>"))
     print(f"built {len(chapters)} chapters -> {OUT}")
 
