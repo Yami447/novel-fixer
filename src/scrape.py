@@ -22,7 +22,7 @@ def scrape(n):
     if not full:  # some chapters have no <h4>; fall back to the (possibly truncated) visible title
         full = soup.select_one(".chapter-title").get_text(strip=True).split(" - ", 1)[-1]
     # strip duplicated numbering prefixes: "Chapter 173:", "294 Chapter 253:", "49:" — but never "3-Stars"
-    pats = [r"^\s*(?:Chapter\s+)?\d+\s*:\s*", r"^\s*\d+\s+(?=Chapter\b)", r"^\s*Chapter\s+\d+\s+[-–]\s+"]
+    pats = [r"^\s*(?:Chapter\s+)?\d+\s*:\s*", r"^\s*\d+\s+(?=Chapter\b)", r"^\s*Chapter\s+\d+\s+[-–]\s+", r"^\s*Chapter\s+\d+\s+\d+\s*:\s*"]
     while True:
         new = full
         for pat in pats:
